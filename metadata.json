@@ -1,0 +1,7 @@
+{
+  "name": "BotaniVerse - Ilmu Tanaman Interaktif",
+  "description": "Platform edukasi ilmu tanaman yang menyediakan ensiklopedia mendalam, sejarah botani, dan kuis interaktif yang ditenagai oleh AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
